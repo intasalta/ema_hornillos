@@ -1,0 +1,17 @@
+{
+  "folder": "hornillos",
+  "siga_id": 488,
+  "siga_internal_id": "A872925",
+  "name": "Hornillos - IPAF NOA",
+  "short_name": "Hornillos IPAF NOA",
+  "city": "Hornillos",
+  "province": "Jujuy",
+  "location_label": "Hornillos, Jujuy",
+  "description": "IPAF NOA del INTA • RN Nº 9, Km 1763 CP (4622)",
+  "latitude": -23.66,
+  "longitude": -65.43,
+  "elevation_m": 2241,
+  "model": "Nimbus THP (SIGA INTA)",
+  "has_wind": false,
+  "siga_url": "https://siga.inta.gob.ar/#/data"
+}
