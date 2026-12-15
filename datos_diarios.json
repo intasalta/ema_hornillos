@@ -9633,12 +9633,12 @@
   },
   {
     "fecha": "2026-12-14",
-    "temp_media": 19.8,
+    "temp_media": 19.7,
     "temp_max": 28.6,
     "hora_max": "11:10",
     "temp_min": 12.3,
     "hora_min": "07:00",
-    "hum_media": 65.3,
+    "hum_media": 65.7,
     "hum_max": 100.0,
     "hum_min": 10.0,
     "temp_suelo_10": 27.5,
@@ -9654,9 +9654,9 @@
     "rafaga_max": null,
     "hora_rafaga": "--",
     "dir_dom": "---",
-    "grados_calor": 1.4,
+    "grados_calor": 1.5,
     "grados_frio": 2.9,
-    "registros": 141,
+    "registros": 143,
     "fuente": "10min"
   }
 ]
