@@ -9699,7 +9699,7 @@
     "hum_min": 64.0,
     "temp_suelo_10": 23.2,
     "temp_suelo_10_max": 24.8,
-    "temp_suelo_10_min": 21.8,
+    "temp_suelo_10_min": 21.7,
     "rocio_medio": 6.2,
     "tension_vapor": 9.51,
     "horas_frio": 0.0,
@@ -9712,7 +9712,7 @@
     "dir_dom": "---",
     "grados_calor": 1.4,
     "grados_frio": 0.0,
-    "registros": 32,
+    "registros": 33,
     "fuente": "10min"
   }
 ]
