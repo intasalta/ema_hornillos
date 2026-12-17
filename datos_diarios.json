@@ -9439,7 +9439,7 @@
     "fecha": "2026-12-07",
     "temp_media": 19.6,
     "temp_max": 27.5,
-    "hora_max": "17:50",
+    "hora_max": "18:00",
     "temp_min": 13.0,
     "hora_min": "23:50",
     "hum_media": 65.0,
@@ -9460,7 +9460,7 @@
     "dir_dom": "---",
     "grados_calor": 0.0,
     "grados_frio": 0.4,
-    "registros": 37,
+    "registros": 36,
     "fuente": "diario"
   },
   {
