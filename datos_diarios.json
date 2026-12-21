@@ -9837,9 +9837,9 @@
     "hum_media": 91.5,
     "hum_max": 100.0,
     "hum_min": 84.0,
-    "temp_suelo_10": 27.5,
+    "temp_suelo_10": 27.4,
     "temp_suelo_10_max": 29.1,
-    "temp_suelo_10_min": 26.0,
+    "temp_suelo_10_min": 25.9,
     "rocio_medio": 16.4,
     "tension_vapor": 18.64,
     "horas_frio": 0.0,
@@ -9852,7 +9852,7 @@
     "dir_dom": "---",
     "grados_calor": 0.2,
     "grados_frio": 0.1,
-    "registros": 34,
+    "registros": 35,
     "fuente": "10min"
   }
 ]
