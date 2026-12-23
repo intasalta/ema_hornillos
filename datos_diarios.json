@@ -9609,7 +9609,7 @@
     "temp_max": 37.4,
     "hora_max": "15:30",
     "temp_min": 12.2,
-    "hora_min": "07:10",
+    "hora_min": "07:20",
     "hum_media": 49.0,
     "hum_max": 83.0,
     "hum_min": 3.0,
@@ -9628,7 +9628,7 @@
     "dir_dom": "---",
     "grados_calor": 0.2,
     "grados_frio": 5.0,
-    "registros": 101,
+    "registros": 100,
     "fuente": "diario"
   },
   {
@@ -9890,14 +9890,14 @@
     "hora_max": "00:50",
     "temp_min": 18.2,
     "hora_min": "03:20",
-    "hum_media": 87.1,
+    "hum_media": 86.9,
     "hum_max": 95.0,
-    "hum_min": 77.0,
+    "hum_min": 76.0,
     "temp_suelo_10": 25.7,
     "temp_suelo_10_max": 27.9,
-    "temp_suelo_10_min": 24.0,
+    "temp_suelo_10_min": 23.9,
     "rocio_medio": 16.9,
-    "tension_vapor": 19.37,
+    "tension_vapor": 19.32,
     "horas_frio": 0.0,
     "unidades_frio": null,
     "lluvia_mm": 0.0,
@@ -9908,7 +9908,7 @@
     "dir_dom": "---",
     "grados_calor": 0.0,
     "grados_frio": 0.3,
-    "registros": 44,
+    "registros": 45,
     "fuente": "10min"
   }
 ]
