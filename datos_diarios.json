@@ -9643,7 +9643,7 @@
     "hum_min": 33.0,
     "temp_suelo_10": 27.5,
     "temp_suelo_10_max": 31.6,
-    "temp_suelo_10_min": 26.9,
+    "temp_suelo_10_min": 27.1,
     "rocio_medio": 11.1,
     "tension_vapor": 13.61,
     "horas_frio": 0.0,
@@ -9655,8 +9655,8 @@
     "hora_rafaga": "--",
     "dir_dom": "---",
     "grados_calor": 0.5,
-    "grados_frio": 1.7,
-    "registros": 68,
+    "grados_frio": 1.6,
+    "registros": 67,
     "fuente": "diario"
   },
   {
