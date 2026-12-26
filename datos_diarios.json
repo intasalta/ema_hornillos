@@ -9691,12 +9691,12 @@
     "fecha": "2026-12-16",
     "temp_media": 18.6,
     "temp_max": 29.9,
-    "hora_max": "16:10",
+    "hora_max": "16:20",
     "temp_min": 11.0,
     "hora_min": "23:50",
     "hum_media": 53.0,
     "hum_max": 88.0,
-    "hum_min": 34.0,
+    "hum_min": 35.0,
     "temp_suelo_10": 25.4,
     "temp_suelo_10_max": 30.8,
     "temp_suelo_10_min": 27.4,
@@ -9712,7 +9712,7 @@
     "dir_dom": "---",
     "grados_calor": 0.3,
     "grados_frio": 0.8,
-    "registros": 47,
+    "registros": 46,
     "fuente": "diario"
   },
   {
