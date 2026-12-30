@@ -9822,9 +9822,9 @@
     "rafaga_max": null,
     "hora_rafaga": "--",
     "dir_dom": "---",
-    "grados_calor": 0.1,
+    "grados_calor": 0.0,
     "grados_frio": 4.7,
-    "registros": 100,
+    "registros": 98,
     "fuente": "diario"
   },
   {
