@@ -9880,7 +9880,7 @@
     "dir_dom": "---",
     "grados_calor": 0.0,
     "grados_frio": 5.9,
-    "registros": 92,
+    "registros": 91,
     "fuente": "diario"
   },
   {
@@ -10138,14 +10138,14 @@
   {
     "fecha": "2027-01-01",
     "temp_media": 13.2,
-    "temp_max": 14.1,
-    "hora_max": "08:40",
+    "temp_max": 14.3,
+    "hora_max": "08:50",
     "temp_min": 12.1,
     "hora_min": "05:00",
     "hum_media": 89.9,
     "hum_max": 96.0,
     "hum_min": 84.0,
-    "temp_suelo_10": 22.1,
+    "temp_suelo_10": 22.0,
     "temp_suelo_10_max": 24.8,
     "temp_suelo_10_min": 20.1,
     "rocio_medio": 11.5,
@@ -10160,7 +10160,7 @@
     "dir_dom": "---",
     "grados_calor": 1.9,
     "grados_frio": 0.0,
-    "registros": 53,
+    "registros": 54,
     "fuente": "10min"
   }
 ]
