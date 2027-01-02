@@ -9889,9 +9889,9 @@
     "temp_max": 39.0,
     "hora_max": "13:30",
     "temp_min": 18.2,
-    "hora_min": "03:50",
+    "hora_min": "04:00",
     "hum_media": 53.0,
-    "hum_max": 95.0,
+    "hum_max": 93.0,
     "hum_min": 6.0,
     "temp_suelo_10": 29.1,
     "temp_suelo_10_max": 35.5,
@@ -9908,7 +9908,7 @@
     "dir_dom": "---",
     "grados_calor": 0.0,
     "grados_frio": 7.9,
-    "registros": 121,
+    "registros": 120,
     "fuente": "diario"
   },
   {
